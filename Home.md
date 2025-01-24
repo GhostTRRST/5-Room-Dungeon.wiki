@@ -1,1 +1,1 @@
-Welcome to the 5-Room-Dungeon wiki!
+Welcome to our project wiki! Our dungeon project takes place in the city of Atlantis. You will traverse the rooms in hope of defeating the king of Atlantis, Poseidon. There are three items that you can acquire to help you on your journey, These consist of mermaid scales, an invisibility potion, and a fish. Throughout the rooms you will encounter obstacles such as cliff jumps, a trapped rooms, and enemies which consist of Poseidon (the final boss you will fight) and Aquaman.
